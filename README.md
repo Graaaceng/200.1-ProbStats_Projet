@@ -46,3 +46,12 @@ la quantité de précipitation en hiver ?
 Le graphique devra permettre de visualiser la relation entre les précipitations
 estivales et hivernales. Il est imposé de pouvoir visualiser comment cette
 relation a évolué au fil du temps.
+
+Le graphique sera construit de la manière suivante :
+
+- Un axe horizontal représentant les années
+- Deux axes verticaux représentant la quantité de précipitation et la température moyenne
+- La quantité de précipitation sera représentée par des barres verticales, une pour l'été et une pour l'hiver pour chaque année.
+  - La quantité de précipitation en été représente la somme des précipitations de juin, juillet et août. Cette somme est moyennée entre les années.
+  - La quantité de précipitation en hiver représente la somme des précipitations de décembre, janvier (année + 1) et février (année + 1). Cette somme est moyennée entre les années.
+- La température moyenne annuelle est représentée par une ligne continue. Autour de celle-ci, il faut afficher la variance sous forme de zone colorée.
